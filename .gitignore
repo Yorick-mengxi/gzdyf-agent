@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+*.jsonl
+.db_config.json
+batch_upload.py
+deploy_api.sh
